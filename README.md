@@ -1,4 +1,5 @@
 # Prediksi Churn Pelanggan
+https://customer-churn-prediction-zoryoru.streamlit.app/
 
 Proyek data science end-to-end untuk memprediksi pelanggan e-commerce yang berisiko churn: mulai dari inspeksi data dan penelusuran *data leakage*, perbandingan model, analisis biaya keputusan, sampai demo interaktif dengan Streamlit.
 
